@@ -31,10 +31,10 @@ This project uses file handling to store journal entries permanently in a text f
 
 ## Output:
 
-! [screenshot1](1.png)
-! [screenshot2](2.png)
-! [screenshot3](3.png)
-! [screenshot4](4.png)
-! [screenshot5](5.png)
-! [screenshot6](6.png)
-! [screenshot7](7.png)
+![screenshot1](1.png)
+![screenshot2](2.png)
+![screenshot3](3.png)
+![screenshot4](4.png)
+![screenshot5](5.png)
+![screenshot6](6.png)
+![screenshot7](7.png)
